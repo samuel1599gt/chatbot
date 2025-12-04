@@ -1,0 +1,230 @@
+[
+    {
+    "pregunta": "¿Cuáles son los horarios de atención?",
+    "respuesta": "Nuestro horario de atención es de lunes a viernes de 8:00 a.m. a 5:00 p.m. y sábados de 9:00 a.m. a 1:00 p.m."
+    },
+    {
+    "pregunta": "Hola",
+    "respuesta": "¡Hola! Bienvenido a nuestro servicio. ¿En qué podemos ayudarte hoy?"
+    },
+
+
+    {
+        "pregunta": "¿Qué es la Visa O-1 y qué tipo de logros se necesitan para calificar?",
+        "respuesta": "La Visa O-1 es para personas con habilidades extraordinarias en artes, ciencias, negocios, educación o deportes. Se debe demostrar reconocimiento sostenido mediante premios, prensa, publicaciones, posiciones destacadas o contribuciones significativas en el campo."
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre una Visa O-1 y una Visa H-1B?",
+        "respuesta": "La O-1 es para personas con logros extraordinarios y no tiene cupo anual. La H-1B es para profesionales con especialización, depende de una lotería anual y tiene límites numéricos."
+    },
+    {
+        "pregunta": "¿Qué es el límite o cupo anual de la Visa H-1B?",
+        "respuesta": "El cupo anual es de 85,000 visas. Cuando la cantidad de solicitudes supera ese número, se realiza una lotería aleatoria."
+    },
+    {
+        "pregunta": "¿Si soy atleta o artista debo aplicar a la Visa P-1?",
+        "respuesta": "Sí. La Visa P-1 es para atletas individuales o equipos, y para grupos de entretenimiento reconocidos internacionalmente."
+    },
+    {
+        "pregunta": "¿Qué se considera una inversión sustancial en la Visa E-2?",
+        "respuesta": "Generalmente entre $60,000 y $200,000 USD dependiendo del tipo de negocio. La inversión debe ser suficiente para que el negocio opere exitosamente."
+    },
+    {
+        "pregunta": "¿Qué nacionalidades pueden aplicar a la Visa E-2?",
+        "respuesta": "Solo ciudadanos de países con tratado comercial con EE. UU., como Colombia, México, España, Argentina, Italia y otros."
+    },
+    {
+        "pregunta": "¿Necesito una oferta laboral para la Visa O-1?",
+        "respuesta": "Sí. Se requiere un patrocinador o agente en Estados Unidos que represente al beneficiario."
+    },
+
+    
+
+    {
+        "pregunta": "¿Cuáles son las categorías de preferencia familiar para la residencia?",
+        "respuesta": "Las principales son IR1/CR1 (cónyuges), F1 (hijos solteros), F2A (cónyuges e hijos de residentes), F2B (hijos adultos), F3 (hijos casados), F4 (hermanos de ciudadanos)."
+    },
+    {
+        "pregunta": "¿Cuánto tarda la residencia por matrimonio?",
+        "respuesta": "De 10 a 18 meses si el cónyuge es ciudadano, y más tiempo si el cónyuge es residente debido a los tiempos del Boletín de Visas."
+    },
+    {
+        "pregunta": "¿Qué evidencia demuestra que un matrimonio es genuino?",
+        "respuesta": "Fotos, cuentas bancarias conjuntas, arrendamientos, viajes, mensajes, facturas compartidas y cualquier evidencia que muestre vida en común."
+    },
+    {
+        "pregunta": "¿Qué es el boletín de visas?",
+        "respuesta": "Es un informe mensual que indica la disponibilidad de visas basadas en preferencia familiar o laboral. Afecta directamente el tiempo de espera."
+    },
+    {
+        "pregunta": "¿Qué es la Certificación Laboral PERM?",
+        "respuesta": "Es un proceso donde el empleador demuestra que no hay trabajadores estadounidenses calificados para el puesto ofrecido. Es un requisito para muchas residencias EB-2 y EB-3."
+    },
+    {
+        "pregunta": "¿Qué es la Visa EB-1A?",
+        "respuesta": "Es una categoría de residencia para personas con habilidades extraordinarias. No requiere oferta laboral y es más exigente que la O-1."
+    },
+
+    
+
+    {
+        "pregunta": "¿Es obligatorio traducir mis documentos al inglés?",
+        "respuesta": "Sí. USCIS requiere traducciones certificadas de todo documento que no esté en inglés."
+    },
+    {
+        "pregunta": "¿Qué hago si me falta un documento original?",
+        "respuesta": "Debe solicitar un duplicado en la autoridad correspondiente de su país de origen. USCIS no acepta copias simples no verificadas."
+    },
+    {
+        "pregunta": "¿Puedo incluir dependientes en mi solicitud de visa de trabajo?",
+        "respuesta": "Sí. Los dependientes usan categorías como O-3, E-2D, H-4 y otras, dependiendo de la visa principal."
+    },
+    {
+        "pregunta": "¿Qué significa carga pública?",
+        "respuesta": "Es un análisis que determina si el solicitante puede depender económicamente de beneficios públicos en Estados Unidos. Se aplica a ciertos procesos de residencia."
+    },
+
+    
+
+    {
+        "pregunta": "¿Puedo aplicar nuevamente si me negaron la visa?",
+        "respuesta": "Sí. No existe límite de aplicaciones, pero es importante corregir la razón del rechazo previo."
+    },
+    {
+        "pregunta": "¿Cómo afecta un antecedente penal menor a mi solicitud?",
+        "respuesta": "Infracciones menores como multas de tránsito usualmente no afectan, pero delitos más graves pueden requerir un perdón migratorio."
+    },
+    {
+        "pregunta": "¿Puedo cambiar de estatus dentro de Estados Unidos?",
+        "respuesta": "Sí, mientras la solicitud se presente antes de que expire el estatus autorizado en el I-94."
+    },
+    {
+        "pregunta": "¿Qué opciones tengo si estoy fuera de estatus?",
+        "respuesta": "Dependiendo del tiempo y la situación, podría requerir un perdón, salir del país o solicitar un beneficio humanitario."
+    },
+    {
+        "pregunta": "¿Se puede solicitar un perdón migratorio?",
+        "respuesta": "Sí. USCIS ofrece distintos tipos de perdones para violaciones migratorias o penales, dependiendo del caso."
+    },
+
+    
+
+    {
+        "pregunta": "¿Qué preguntas hacen en la entrevista de visa?",
+        "respuesta": "Preguntan sobre el propósito del viaje, vínculos en el país de origen, empleo, estudios y capacidad económica."
+    },
+    {
+        "pregunta": "¿Qué documentos debo llevar a mi cita consular?",
+        "respuesta": "Pasaporte, DS-160, comprobantes financieros, itinerario, cartas de invitación y documentos de soporte relacionados a la visa solicitada."
+    },
+    {
+        "pregunta": "¿Qué es el estatus administrativo 221(g)?",
+        "respuesta": "Es una revisión adicional donde la embajada necesita más tiempo o documentos antes de tomar una decisión."
+    },
+    {
+        "pregunta": "¿Puedo reagendar mi cita en la embajada?",
+        "respuesta": "Sí, siempre que el sistema de la embajada en su país tenga disponibilidad."
+    },
+
+    
+
+    {
+        "pregunta": "¿Cuánto tiempo puedo quedarme en Estados Unidos con Visa B-1/B-2?",
+        "respuesta": "Generalmente hasta 6 meses, según lo que determine el oficial de CBP."
+    },
+    {
+        "pregunta": "¿Puedo entrar como turista si tengo un proceso migratorio en trámite?",
+        "respuesta": "Sí, pero el oficial puede evaluar si realmente su intención es temporal. Debe demostrar lazos fuertes con su país."
+    },
+    {
+        "pregunta": "¿Qué pasa si me paso del tiempo permitido en el I-94?",
+        "respuesta": "Puede incurrir en presencia ilegal y enfrentar prohibiciones de reingreso de 3 a 10 años."
+    },
+    {
+        "pregunta": "¿Puedo viajar mientras mi cambio de estatus está en proceso?",
+        "respuesta": "No se recomienda. Viajar puede cancelar automáticamente el proceso, dependiendo del tipo de solicitud."
+    },
+
+    
+
+    {
+        "pregunta": "¿Cuánto dinero debo demostrar para una Visa F-1?",
+        "respuesta": "Debe demostrar fondos suficientes para cubrir matrícula, alojamiento, seguro y gastos personales por al menos el primer año."
+    },
+    {
+        "pregunta": "¿Puedo trabajar con Visa F-1?",
+        "respuesta": "Sí, pero solo en el campus o con permisos especiales como OPT o CPT aprobados."
+    },
+    {
+        "pregunta": "¿Qué es el OPT?",
+        "respuesta": "Es un permiso que permite trabajar hasta 12 meses después de completar los estudios. STEM permite extensión adicional."
+    },
+
+   
+
+    {
+        "pregunta": "¿Cuáles son los requisitos para solicitar la ciudadanía?",
+        "respuesta": "Generalmente: 3 o 5 años de residencia, buen carácter moral, presencia física suficiente, y aprobar los exámenes de inglés y civismo."
+    },
+    {
+        "pregunta": "¿Puedo solicitar la ciudadanía si debo impuestos?",
+        "respuesta": "Sí, siempre que tenga un acuerdo de pago firmado con el IRS."
+    },
+
+   
+
+    {
+        "pregunta": "¿Puedo renovar mi visa sin entrevista?",
+        "respuesta": "Sí, si cumple con las condiciones del programa de exención de entrevista de su país."
+    },
+    {
+        "pregunta": "¿Qué pasa si mi pasaporte vence pero mi visa sigue vigente?",
+        "respuesta": "Puede viajar usando ambos pasaportes: el nuevo y el anterior con la visa válida."
+    },
+
+    
+
+    {
+        "pregunta": "¿Qué es el parole humanitario?",
+        "respuesta": "Es un permiso temporal para ingresar a Estados Unidos por razones humanitarias urgentes."
+    },
+    {
+        "pregunta": "¿Qué es la Visa U?",
+        "respuesta": "Es una visa para víctimas de ciertos crímenes que han colaborado con autoridades."
+    },
+    {
+        "pregunta": "¿Qué es la Visa T?",
+        "respuesta": "Es una visa para víctimas de trata de personas."
+    },
+
+    
+
+    {
+        "pregunta": "¿Qué servicios ofrece la abogada?",
+        "respuesta": "Ofrecemos asesoría en visas de trabajo, talento, inversión, familia, residencia, ciudadanía, asilo, TPS, VAWA, Visa U, apelaciones y representación ante USCIS."
+    },
+    {
+        "pregunta": "¿Atienden clientes internacionalmente?",
+        "respuesta": "Sí. Atendemos clientes de Latinoamérica, Europa y otros países que buscan procesos migratorios hacia Estados Unidos."
+    },
+    {
+        "pregunta": "¿Cómo puedo agendar una consulta con la abogada?",
+        "respuesta": "Puede agendar por WhatsApp, llamada directa, correo o formulario web."
+    },
+    {
+        "pregunta": "¿Qué incluye la consulta inicial?",
+        "respuesta": "Incluye revisión del caso, análisis de elegibilidad, revisión de documentos y un plan migratorio personalizado."
+    },
+    {
+        "pregunta": "¿La abogada ofrece facilidades de pago?",
+        "respuesta": "Sí. Dependiendo del caso ofrecemos planes de pago flexibles."
+    },
+    {
+        "pregunta": "¿Representan casos de emergencia migratoria?",
+        "respuesta": "Sí, manejamos casos urgentes como retenciones, órdenes de deportación, RFEs y NOIDs."
+    },
+    {
+        "pregunta": "¿Puedo contratar sus servicios estando fuera de Estados Unidos?",
+        "respuesta": "Sí. Todo el proceso se puede manejar de forma virtual sin necesidad de estar físicamente en Estados Unidos."
+    }
+]

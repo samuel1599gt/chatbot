@@ -1,0 +1,130 @@
+/* Botón flotante */
+#chatbot-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px; /* Ajusté un poco el tamaño para que sea más estético */
+    height: 60px;
+    cursor: pointer;
+    z-index: 1000;
+    transition: transform 0.2s;
+    background: white; /* Fondo blanco por si la imagen es transparente */
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#chatbot-button img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#chatbot-button:hover {
+    transform: scale(1.1);
+}
+
+/* Ventana del chat */
+#chat-window {
+    position: fixed;
+    bottom: 90px; /* Un poco más arriba del botón */
+    right: 20px;
+    width: 320px;
+    height: 450px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    /* CAMBIO IMPORTANTE: display none para que empiece oculto */
+    display: none; 
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 1000;
+    font-family: sans-serif;
+}
+
+/* Header (Cambiado de # a . porque en HTML es class) */
+.chat-header {
+    background: #4a4ae6;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#close-chat {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Cuerpo de Mensajes */
+#messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column; /* Para que los mensajes se apilen */
+}
+
+/* Estilos de las burbujas */
+.msg-user,
+.msg-bot {
+    padding: 10px 15px;
+    margin: 5px 0;
+    max-width: 80%;
+    border-radius: 15px;
+    font-size: 14px;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+.msg-user {
+    background: #4a4ae6;
+    color: white;
+    align-self: flex-end; /* Alineado a la derecha */
+    border-bottom-right-radius: 2px;
+}
+
+.msg-bot {
+    background: #e0e0e0;
+    color: #333;
+    align-self: flex-start; /* Alineado a la izquierda */
+    border-bottom-left-radius: 2px;
+}
+
+/* Área de Input (Cambiado de # a . porque en HTML es class) */
+.chat-input {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #eee;
+    background: white;
+    gap: 8px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    outline: none;
+}
+
+.chat-input button {
+    padding: 8px 15px;
+    background: #4a4ae6;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.chat-input button:hover {
+    background: #3b3be0;
+}
+
